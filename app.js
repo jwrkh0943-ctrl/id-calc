@@ -89,6 +89,7 @@
     if (platform === 'shopee') {
       var ar = mall ? st.r.sm : st.r.sa;
       add('Biaya administrasi' + (st.umkm ? ' (potongan UMKM 50%)' : ''), ar * umkm, base * ar / 100 * umkm);
+      add('Biaya proses pesanan', null, 1250);
       if (mall) { var mp = base * 0.018; add('Biaya pembayaran Mall', 1.8, Math.min(mp, 50000), mp > 50000); }
       if (st.gox) {
         var gr = st.goxType === 'khusus' ? st.r.sgk : st.r.sg;
@@ -106,6 +107,7 @@
       add('Komisi platform' + (st.umkm ? ' (potongan UMKM 50%)' : ''), pr * umkm, base * pr / 100 * umkm);
       var da = base * st.r.td / 100;
       add('Komisi dinamis (termasuk gratis ongkir)', st.r.td, Math.min(da, 60000), da > 60000);
+      add('Biaya pemrosesan pesanan', null, 1250);
       if (mall) { var tm = base * 0.018; add('Biaya layanan Mall', 1.8, Math.min(tm, 50000), tm > 50000); }
       if (st.gxp) add('Growth Xtra', st.r.tg, base * st.r.tg / 100);
       if (st.gxpSuper) { var gs = base * 0.02; add('Growth Xtra Super', 2, Math.min(gs, 20000), gs > 20000); }
@@ -122,7 +124,7 @@
     return {
       rows: rows, feeTotal: feeTotal, tax: tax, payout: payout, ads: ads,
       profit: profit, margin: st.price > 0 ? profit / st.price * 100 : 0,
-      base: base, feePct: st.price > 0 ? feeTotal / st.price * 100 : 0
+      base: base, feePct: st.price > 0 ? (feeTotal + tax) / st.price * 100 : 0
     };
   }
 
@@ -149,6 +151,8 @@
   }
 
   /* ---------- state <-> URL ---------- */
+  var RATE_MAP = { ra: 'sa', rm: 'sm', rg: 'sg', rgk: 'sgk', tp: 'tp', tm: 'tm', td: 'td', tg: 'tg' };
+
   var QS = ['platform', 'seller', 'cat', 'price', 'discount', 'hpp', 'packaging', 'ads', 'other',
     'gox', 'goxType', 'promo', 'live', 'preorder', 'insurance', 'gxp', 'gxpSuper',
     'liveSpecial', 'logistics', 'pph22', 'umkm', 'target', 'ra', 'rm', 'rg', 'rgk', 'tp', 'tm', 'td', 'tg'];
@@ -159,9 +163,8 @@
     QS.forEach(function (k) {
       if (!q.has(k)) return;
       var v = q.get(k);
-      if (['price', 'discount', 'hpp', 'packaging', 'ads', 'other', 'logistics', 'target', 'ra', 'rm', 'rg', 'rgk', 'tp', 'tm', 'td', 'tg'].indexOf(k) >= 0) {
-        if (k.length === 2) st.r[k] = num(v); else st[k] = num(v);
-      }
+      if (RATE_MAP[k]) st.r[RATE_MAP[k]] = num(v);
+      else if (['price', 'discount', 'hpp', 'packaging', 'ads', 'other', 'logistics', 'target'].indexOf(k) >= 0) st[k] = num(v);
       else if (['gox', 'live', 'preorder', 'insurance', 'gxp', 'gxpSuper', 'liveSpecial', 'pph22', 'umkm'].indexOf(k) >= 0) st[k] = (v === '1' || v === 'true');
       else st[k] = v;
     });
@@ -176,7 +179,7 @@
     if (!history.replaceState) return;
     var q = new URLSearchParams();
     QS.forEach(function (k) {
-      var v = (k.length === 2) ? st.r[k] : st[k];
+      var v = RATE_MAP[k] ? st.r[RATE_MAP[k]] : st[k];
       if (typeof v === 'boolean') v = v ? '1' : '0';
       if (v !== '' && v !== null && v !== undefined) q.set(k, v);
     });
@@ -238,7 +241,7 @@
       if (el.pph22) el.pph22.checked = st.pph22;
       if (el.umkm) el.umkm.checked = st.umkm;
       ['ra', 'rm', 'rg', 'rgk', 'tp', 'tm', 'td', 'tg'].forEach(function (k) {
-        if (el[k]) el[k].value = String(st.r[k]).replace('.', ',');
+        if (el[k]) el[k].value = String(st.r[RATE_MAP[k]]).replace('.', ',');
       });
     }
 
@@ -261,7 +264,7 @@
       if (el.pph22) st.pph22 = el.pph22.checked;
       if (el.umkm) st.umkm = el.umkm.checked;
       ['ra', 'rm', 'rg', 'rgk', 'tp', 'tm', 'td', 'tg'].forEach(function (k) {
-        if (el[k]) st.r[k] = Math.max(0, num(el[k].value));
+        if (el[k]) st.r[RATE_MAP[k]] = Math.max(0, num(el[k].value));
       });
     }
 
@@ -400,7 +403,7 @@
       el.cat.addEventListener('change', function () {
         st.r = ratesOf(catById(el.cat.value));
         ['ra', 'rm', 'rg', 'rgk', 'tp', 'tm', 'td', 'tg'].forEach(function (k) {
-          if (el[k]) el[k].value = String(st.r[k]).replace('.', ',');
+          if (el[k]) el[k].value = String(st.r[RATE_MAP[k]]).replace('.', ',');
         });
         render();
       });
