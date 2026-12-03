@@ -48,9 +48,7 @@
   </div>
   <div class="calc-body">
     <form class="form" onsubmit="return false" aria-label="Data produk">
-      <select id="f-platform" class="sr-only" tabindex="-1" aria-hidden="true">
-        <option value="compare">Bandingkan</option><option value="shopee">Shopee</option><option value="tiktok">TikTok Shop</option>
-      </select>
+      <input type="hidden" id="f-platform" value="compare">
       <div class="field">
         <label for="f-cat">Kategori produk</label>
         <select id="f-cat" class="input"></select>
@@ -151,7 +149,7 @@
         <div class="sub"><span class="badge good" id="r-margin">—</span><span id="r-note"></span></div>
         <div class="result-stats">
           <div><span>Dana diterima</span><b id="r-payout">—</b></div>
-          <div><span>Total potongan platform</span><b id="r-fees">—</b><span id="r-fees-pct" class="tiny" style="color:rgba(255,255,255,.7)"></span></div>
+          <div><span>Total potongan (biaya + pajak)</span><b id="r-fees">—</b><span id="r-fees-pct" class="tiny" style="color:rgba(255,255,255,.7)"></span></div>
         </div>
         <p class="result-note" id="r-subnote">Sudah termasuk biaya admin/komisi, biaya per pesanan, program opsional, dan pajak yang dipotong.</p>
         <div class="result-actions">
@@ -223,7 +221,7 @@
   <p class="small">Produk fashion, modal Rp70.000, kemasan Rp3.000, iklan 10%, Shopee Non-Star + GOX 9%, PPh 22 aktif.</p>
   <div class="table-wrap"><table class="data">
     <thead><tr><th>Target margin bersih</th><th>Harga jual</th><th>Dana diterima</th><th>Laba bersih</th></tr></thead>
-    <tbody><tr><td class="num">10%</td><td class="num">Rp119.300</td><td class="num">Rp96.874</td><td class="num">Rp11.944</td></tr><tr><td class="num">15%</td><td class="num">Rp129.700</td><td class="num">Rp105.428</td><td class="num">Rp19.458</td></tr><tr><td class="num">20%</td><td class="num">Rp142.100</td><td class="num">Rp115.627</td><td class="num">Rp28.417</td></tr><tr><td class="num">25%</td><td class="num">Rp157.100</td><td class="num">Rp127.965</td><td class="num">Rp39.255</td></tr><tr><td class="num">30%</td><td class="num">Rp175.700</td><td class="num">Rp143.263</td><td class="num">Rp52.693</td></tr></tbody>
+    <tbody><tr><td class="num">10%</td><td class="num">Rp119.300</td><td class="num">Rp96.874</td><td class="num">Rp11.944</td></tr><tr><td class="num">15%</td><td class="num">Rp129.700</td><td class="num">Rp105.428</td><td class="num">Rp19.458</td></tr><tr><td class="num">20%</td><td class="num">Rp142.200</td><td class="num">Rp115.710</td><td class="num">Rp28.490</td></tr><tr><td class="num">25%</td><td class="num">Rp157.200</td><td class="num">Rp128.047</td><td class="num">Rp39.327</td></tr><tr><td class="num">30%</td><td class="num">Rp175.800</td><td class="num">Rp143.346</td><td class="num">Rp52.766</td></tr></tbody>
   </table></div>
   <div class="callout info"><b>Perhatikan lonjakannya.</b> Menaikkan target margin dari 10% ke 20% tidak menaikkan harga dua kali, tetapi dari 20% ke 30% lonjakannya makin besar karena penyebutnya makin kecil. Di atas 40%, harga bisa melampaui daya beli pasar — lebih baik menekan HPP atau biaya iklan.</div>
 </div></section>

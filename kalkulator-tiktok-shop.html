@@ -44,9 +44,7 @@
   </div>
   <div class="calc-body">
     <form class="form" onsubmit="return false" aria-label="Data produk">
-      <select id="f-platform" class="sr-only" tabindex="-1" aria-hidden="true">
-        <option value="compare">Bandingkan</option><option value="shopee">Shopee</option><option value="tiktok">TikTok Shop</option>
-      </select>
+      <input type="hidden" id="f-platform" value="compare">
       <div class="field">
         <label for="f-cat">Kategori produk</label>
         <select id="f-cat" class="input"></select>
@@ -147,7 +145,7 @@
         <div class="sub"><span class="badge good" id="r-margin">—</span><span id="r-note"></span></div>
         <div class="result-stats">
           <div><span>Dana diterima</span><b id="r-payout">—</b></div>
-          <div><span>Total potongan platform</span><b id="r-fees">—</b><span id="r-fees-pct" class="tiny" style="color:rgba(255,255,255,.7)"></span></div>
+          <div><span>Total potongan (biaya + pajak)</span><b id="r-fees">—</b><span id="r-fees-pct" class="tiny" style="color:rgba(255,255,255,.7)"></span></div>
         </div>
         <p class="result-note" id="r-subnote">Sudah termasuk biaya admin/komisi, biaya per pesanan, program opsional, dan pajak yang dipotong.</p>
         <div class="result-actions">

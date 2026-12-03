@@ -208,6 +208,7 @@ section.block { padding: 46px 0; }
 section.block.tint { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .kicker { font-size: .76rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--brand); margin-bottom: 8px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.grid2 > *, .grid3 > *, .link-cards > *, .calc-body > * { min-width: 0; }
 .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; min-width: 0; }
 .card h3 { margin-bottom: .4em; }
@@ -219,7 +220,7 @@ section.block.tint { background: #fff; border-top: 1px solid var(--line); border
 .link-card b { display: block; margin-bottom: 4px; }
 .link-card span { font-size: .82rem; color: var(--muted); }
 
-.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 14px; background: #fff; max-width: 100%; min-width: 0; }
 table.data { width: 100%; border-collapse: collapse; font-size: .84rem; min-width: 620px; }
 table.data th, table.data td { padding: 9px 12px; border-bottom: 1px solid #edf2f0; text-align: left; white-space: nowrap; }
 table.data th { background: #f7faf9; font-size: .72rem; text-transform: uppercase; letter-spacing: .02em; color: var(--muted); position: sticky; top: 0; }
