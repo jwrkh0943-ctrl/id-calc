@@ -1,0 +1,17 @@
+# UntungLab — kalkulator biaya & margin marketplace Indonesia
+
+> Kalkulator gratis (Bahasa Indonesia) untuk menghitung biaya admin Shopee, komisi TikTok Shop/Tokopedia, laba bersih, harga BEP, dan perbandingan platform. Tarif Desember 2026.
+
+## Alat
+- [Kalkulator semua platform](https://jwrkh0943-ctrl.github.io/id-calc/): Shopee vs TikTok Shop, biaya lengkap, BEP, harga untuk target margin.
+- [Kalkulator Shopee](https://jwrkh0943-ctrl.github.io/id-calc/kalkulator-shopee.html): admin kategori, GOX tarif baru 1 Des 2026, Promo XTRA, biaya proses, PPh 22.
+- [Kalkulator TikTok Shop](https://jwrkh0943-ctrl.github.io/id-calc/kalkulator-tiktok-shop.html): komisi platform + dinamis, logistik, Growth Xtra.
+- [Harga jual & BEP](https://jwrkh0943-ctrl.github.io/id-calc/harga-jual-bep.html): rumus harga, target margin, ROAS.
+
+## Referensi
+- [Tabel biaya admin Shopee 2026](https://jwrkh0943-ctrl.github.io/id-calc/biaya-admin-shopee-2026.html)
+- [Tabel komisi TikTok Shop 2026](https://jwrkh0943-ctrl.github.io/id-calc/biaya-komisi-tiktok-2026.html)
+
+## Catatan
+- Semua tarif platform sudah termasuk PPN; PPh 22 0,5% adalah pajak terpisah.
+- Situs ini bukan afiliasi resmi Shopee, TikTok, atau Tokopedia.
