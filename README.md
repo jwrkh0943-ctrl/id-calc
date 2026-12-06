@@ -1,7 +1,7 @@
 # id-calc — UntungLab
 
 Kalkulator biaya & margin Shopee / TikTok Shop (Bahasa Indonesia).
-Live: https://jwrkh0943-ctrl.github.io/id-calc/
+Live: https://rulecalc.io/id-calc/
 
 - `index.html` — kalkulator semua platform + perbandingan
 - `kalkulator-shopee.html`, `kalkulator-tiktok-shop.html` — versi per platform
