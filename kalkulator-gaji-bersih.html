@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalkulator Gaji Bersih 2026: PPh 21 TER, BPJS, dan take home pay</title>
+<meta name="description" content="Hitung gaji bersih 2026 dari gaji pokok dan tunjangan: potongan BPJS Kesehatan 1%, JHT 2%, JP 1%, PPh 21 tarif efektif (TER) kategori A/B/C, plus rekonsiliasi Desember dengan Pasal 17. Gratis, tanpa daftar.">
+<link rel="canonical" href="https://rulecalc.io/id-calc/kalkulator-gaji-bersih.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2935953160873995" crossorigin="anonymous"></script>
+<meta name="theme-color" content="#0c7c6c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UntungLab">
+<meta property="og:title" content="Kalkulator gaji bersih 2026: PPh 21 TER dan BPJS">
+<meta property="og:description" content="Hitung gaji bersih 2026 dari gaji pokok dan tunjangan: potongan BPJS Kesehatan 1%, JHT 2%, JP 1%, PPh 21 tarif efektif (TER) kategori A/B/C, plus rekonsiliasi Desember dengan Pasal 17. Gratis, tanpa daftar.">
+<meta property="og:url" content="https://rulecalc.io/id-calc/kalkulator-gaji-bersih.html">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c7c6c'/%3E%3Ctext x='32' y='43' font-size='22' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EUL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{max-width:100%}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+:root{
+--bg:#f5f8f7;--card:#ffffff;--ink:#0e1b19;--sub:#5c6f6b;--line:#e2e9e7;
+--brand:#0c7c6c;--brand-dark:#075c50;--brand-soft:#e6f4f1;--accent:#ee4d2d;
+--good:#0a7d5c;--bad:#b3261e;--warn:#8a5a00;--radius:16px;
+--shadow:0 1px 2px rgba(16,24,40,.05),0 10px 30px -18px rgba(16,24,40,.3);
+--num:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+:root{--bg:#0e1418;--card:#151d23;--ink:#edf2f5;--sub:#9aa8b3;--line:#26333c;--brand-soft:#17262a;--shadow:0 1px 2px rgba(0,0,0,.4),0 14px 34px -22px #000}
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--card);padding:8px 14px;border-radius:10px;z-index:9}
+body>header.site-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,var(--card));backdrop-filter:saturate(150%) blur(12px);border-bottom:1px solid var(--line)}
+.head-inner{max-width:1080px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:16px;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;font-size:13px;font-weight:800}
+.brand small{display:block;font-size:11.5px;font-weight:600;color:var(--sub);letter-spacing:0}
+.nav{display:flex;gap:4px;flex-wrap:wrap;font-size:13.5px;font-weight:650}
+.nav a{padding:6px 10px;border-radius:9px;color:var(--sub)}
+.nav a:hover,.nav a[aria-current]{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+main{padding:26px 0 10px}
+.hero{padding:6px 0 4px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:5px 12px}
+h1{font-size:clamp(1.55rem,1rem + 2.4vw,2.4rem);line-height:1.16;letter-spacing:-.03em;margin:14px 0 10px;font-weight:830}
+h1 .hl{color:var(--brand)}
+.lede{font-size:16.5px;color:var(--sub);max-width:62ch;margin:0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:12.5px;color:var(--sub);font-weight:600}
+.hero-meta span::before{content:"✓ ";color:var(--good);font-weight:800}
+.local-badge{display:inline-flex;flex-wrap:wrap;gap:4px 8px;margin-top:12px;padding:7px 13px;border:1px solid var(--line);border-radius:14px;background:var(--brand-soft);font-size:12.5px;font-weight:650}
+.answer{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:space-between;margin:20px 0 18px;padding:18px 20px;border-radius:var(--radius);background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.answer .big small{display:block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.85}
+.answer .big span{font-size:clamp(1.6rem,3.4vw,2.2rem);font-weight:830;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.answer .txt{font-size:13.5px;max-width:46ch;opacity:.95;line-height:1.55}
+.answer .chips-inline{display:flex;gap:8px;flex-wrap:wrap;font-size:12px}
+.answer .chips-inline span{background:rgba(255,255,255,.16);border-radius:999px;padding:5px 11px}
+.answer.neg{background:linear-gradient(100deg,var(--brand),#8a3324)}
+.calc-wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:16px;align-items:start}
+@media(max-width:860px){.calc-wrap{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:16px;letter-spacing:-.01em}
+.field{margin-bottom:13px}
+.field label{display:block;font-size:13px;font-weight:750;margin-bottom:5px}
+.inputbox{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.inputbox:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.inputbox .pre,.inputbox .suf{padding:0 10px;font-size:13px;font-weight:750;color:var(--sub);background:var(--brand-soft)}
+.inputbox .pre{display:flex;align-items:center;align-self:stretch}
+.inputbox input{border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-weight:700;font-size:16px;padding:10px;width:100%;font-variant-numeric:tabular-nums}
+select{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14.5px;font-weight:650}
+.hint{display:block;font-size:12px;color:var(--sub);margin-top:4px;line-height:1.45}
+details.adv{margin:6px 0 0;border-top:1px dashed var(--line);padding-top:10px}
+details.adv summary{cursor:pointer;font-size:13px;font-weight:750;color:var(--brand-dark)}
+.mt8{margin-top:8px}.mt16{margin-top:16px}
+.result-card .result-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.result-card h3{margin:0;font-size:16px}
+.badge{font-size:11.5px;font-weight:750;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:4px 10px}
+.bigRow{display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;padding:6px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.bigRow .lbl{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--sub)}
+.bigRow .num{font-size:clamp(1.45rem,3vw,1.95rem);font-weight:830;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.delta{font-size:12.5px;font-weight:750;border-radius:999px;padding:4px 10px;background:var(--brand-soft);color:var(--brand-dark)}
+.delta.neg{background:#fdecea;color:#b42318}
+.delta.pos{background:#e6f5ee;color:#0a7d5c}
+.rrow{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.rrow:last-child{border-bottom:0}
+.rrow .k{color:var(--sub)}
+.rrow .v{font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rrow .v.neg{color:var(--bad)}
+.rrow .v.pos{color:var(--good)}
+.rrow.total{border-top:2px solid var(--line);border-bottom:0;margin-top:4px;padding-top:10px;font-weight:800;font-size:15px}
+.note{font-size:12px;color:var(--sub);margin:10px 0 0;line-height:1.5}
+.section{margin:34px 0 0}
+.section h2{font-size:clamp(1.2rem,1rem + .9vw,1.55rem);letter-spacing:-.02em;margin:0 0 6px}
+.section .sub{color:var(--sub);font-size:14px;margin:0 0 12px}
+.prose p{margin:0 0 10px}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.kpi small{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--sub)}
+.kpi b{display:block;font-size:19px;letter-spacing:-.02em;margin-top:3px}
+.kpi span{display:block;font-size:12.5px;color:var(--sub);margin-top:3px;line-height:1.45}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table.tbl{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+table.tbl th,table.tbl td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+table.tbl th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--sub);background:var(--brand-soft)}
+table.tbl td:not(:first-child){font-variant-numeric:tabular-nums}
+table.tbl tr:last-child td{border-bottom:0}
+table.tbl tr.hl td{background:var(--brand-soft);font-weight:750}
+.table-note{font-size:12px;color:var(--sub);margin:8px 0 0}
+.callout{margin-top:14px;padding:13px 15px;border-radius:13px;background:var(--brand-soft);border:1px solid var(--line);font-size:14px}
+.callout.warn{background:#fff8e8;border-color:#f2e0b6}
+@media (prefers-color-scheme: dark){.callout.warn{background:#2a2113;border-color:#4a3a1a}}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.two-col{grid-template-columns:1fr}}
+.faq details{border:1px solid var(--line);border-radius:13px;background:var(--card);padding:0;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:750;padding:13px 15px;font-size:14.5px}
+.faq .ans{padding:0 15px 13px;font-size:14px;color:var(--ink)}
+.faq .ans p{margin:0}
+.sources{margin-top:16px;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:13.5px}
+.sources h3{margin:0 0 8px;font-size:14px}
+.sources .src-date{font-size:11.5px;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:3px 9px;margin-left:6px}
+.sources ul{margin:0;padding-left:18px}
+.sources li{margin-bottom:5px}
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.related a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px;color:var(--ink);box-shadow:var(--shadow)}
+.related a:hover{border-color:var(--brand);text-decoration:none}
+.related strong{display:block;font-size:14.5px;letter-spacing:-.01em}
+.related span{display:block;font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.45}
+footer.site{margin-top:40px;border-top:1px solid var(--line);background:var(--card);padding:24px 0 28px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+.foot{font-size:13px;color:var(--sub)}
+.foot h4{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);margin:0 0 8px}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li{margin-bottom:5px}
+.foot-brand{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--ink);margin-bottom:8px}
+.copy{font-size:12px;color:var(--sub);margin-top:18px}
+.mono{font-variant-numeric:tabular-nums}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator gaji bersih 2026 (PPh 21 TER dan BPJS)","url":"https://rulecalc.io/id-calc/kalkulator-gaji-bersih.html","applicationCategory":"FinanceApplication","operatingSystem":"Any browser","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"description":"Menghitung gaji bersih karyawan tetap Indonesia tahun 2026: iuran BPJS Kesehatan 1%, JHT 2%, Jaminan Pensiun 1% dengan batas upahnya, PPh 21 tarif efektif rata-rata kategori A/B/C pada Januari–November, dan rekonsiliasi Pasal 17 pada Desember.","featureList":["PPh 21 TER kategori A/B/C","BPJS Kesehatan 1% (batas Rp12 juta)","JHT 2% dan JP 1% (batas Rp11.086.300)","Rekonsiliasi Desember Pasal 17","Gaji bersih dan biaya perusahaan","Perbandingan status PTKP"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"UntungLab","item":"https://rulecalc.io/id-calc/"},{"@type":"ListItem","position":2,"name":"Gaji bersih Anda, setelah BPJS dan PPh 21","item":"https://rulecalc.io/id-calc/kalkulator-gaji-bersih.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana cara menghitung gaji bersih dari gaji kotor?","acceptedAnswer":{"@type":"Answer","text":"Gaji bersih = gaji pokok + tunjangan tetap + penghasilan tidak teratur − iuran BPJS karyawan (Kesehatan 1%, JHT 2%, JP 1%) − PPh 21. Untuk gaji Rp10 juta dan status TK/0, iurannya Rp400.000 dan PPh 21 sekitar Rp261.350, sehingga gaji bersih sekitar Rp9,34 juta."}},{"@type":"Question","name":"Berapa persen potongan BPJS dari gaji?","acceptedAnswer":{"@type":"Answer","text":"Bagian karyawan 4% dari upah bila ikut semua program: 1% BPJS Kesehatan, 2% JHT, dan 1% Jaminan Pensiun. Batas upah Kesehatan Rp12 juta dan JP Rp11.086.300; JHT tidak dibatasi."}},{"@type":"Question","name":"Apakah tunjangan ikut dihitung sebagai dasar BPJS?","acceptedAnswer":{"@type":"Answer","text":"Hanya tunjangan tetap. Uang makan harian, uang transport per kehadiran, lembur, dan insentif tidak masuk dasar iuran BPJS, tetapi tetap menjadi penghasilan yang kena PPh 21."}},{"@type":"Question","name":"Kenapa potongan PPh 21 saya berbeda di bulan Desember?","acceptedAnswer":{"@type":"Answer","text":"Januari sampai November memakai tarif efektif rata-rata (TER) pada bruto bulanan. Desember menghitung pajak setahun dengan tarif Pasal 17, mengurangi PPh yang sudah dipotong sebelas bulan, lalu memotong selisihnya — bisa lebih besar, lebih kecil, atau nol."}},{"@type":"Question","name":"Apakah PTKP berubah pada 2026?","acceptedAnswer":{"@type":"Answer","text":"Belum. PTKP masih mengikuti PMK 101/PMK.010/2016: TK/0 Rp54 juta, tambahan Rp4,5 juta untuk kawin dan Rp4,5 juta per tanggungan, maksimal tiga tanggungan. Wacana kenaikan masih dibahas tanpa peraturan yang berlaku."}},{"@type":"Question","name":"Apakah bonus dan THR kena PPh 21?","acceptedAnswer":{"@type":"Answer","text":"Ya, keduanya menambah bruto pada bulan dibayarkan, sehingga tarif TER bisa naik ke lapisan berikutnya. Karena itu potongan PPh 21 di bulan THR biasanya lebih besar dari bulan biasa."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#calc">Lewati ke kalkulator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">UL</span><span>UntungLab<small>Kalkulator pajak &amp; gaji 2026</small></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="kalkulator-gaji-bersih.html" aria-current="page">Gaji bersih</a>
+      <a href="kalkulator-pph-21.html">PPh 21</a>
+      <a href="kalkulator-thr-2026.html">THR</a>
+      <a href="index.html">Shopee/TikTok</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="hero">
+    <span class="eyebrow">TER 2026 · batas upah JP Rp11.086.300 · rekonsiliasi Desember</span>
+    <h1>Gaji bersih Anda, setelah BPJS dan PPh 21</h1>
+    <div class="local-badge" role="note">🔒 100% di browser Anda · Tanpa daftar · Angka tidak dikirim ke mana pun</div>
+    <p class="lede">Masukkan gaji pokok dan tunjangan. Anda langsung melihat iuran BPJS yang dipotong, PPh 21 bulan ini, gaji bersih yang masuk rekening, dan biaya yang ditanggung perusahaan.</p>
+    <div class="hero-meta">
+      <span>TER PP 58/2023 · dicek 07/12/2026</span>
+      <span>100% di browser Anda</span>
+      <span>Gratis, tanpa daftar</span>
+    </div>
+  </section>
+
+  
+  <div class="answer" id="answerBar">
+    <div class="big"><small>Gaji bersih per bulan</small><span id="aNet">Rp0</span></div>
+    <div class="txt" id="aText">Isi gaji untuk melihat take home pay.</div>
+    <div class="chips-inline"><span>PPh 21 <b id="aPph">Rp0</b></span><span id="aCat">TER A</span></div>
+  </div>
+
+
+  <section class="section" id="calc">
+    <h2 class="sr-only" style="position:absolute;left:-9999px">Calculator</h2>
+    <div class="calc-wrap">
+      <form class="card form-card" id="form" autocomplete="off" onsubmit="return false">
+        
+        <h3>Penghasilan Anda</h3>
+        <div class="field">
+          <label for="pokok">Gaji pokok per bulan</label>
+          <div class="inputbox"><span class="pre">Rp</span><input type="number" id="pokok" value="8000000" min="0" step="100000" inputmode="decimal"></div>
+        </div>
+        <div class="field">
+          <label for="tun">Tunjangan tetap</label>
+          <div class="inputbox"><span class="pre">Rp</span><input type="number" id="tun" value="2000000" min="0" step="100000" inputmode="decimal"></div>
+          <span class="hint">Tunjangan jabatan, keluarga, transport tetap. Uang makan harian dan lembur tidak masuk dasar BPJS.</span>
+        </div>
+        <div class="field">
+          <label for="bonus">Bonus, THR, atau lembur bulan ini</label>
+          <div class="inputbox"><span class="pre">Rp</span><input type="number" id="bonus" value="0" min="0" step="100000" inputmode="decimal"></div>
+          <span class="hint">Penghasilan tidak teratur ikut menambah bruto PPh 21 bulan ini.</span>
+        </div>
+        <div class="field">
+          <label for="ptkp">Status PTKP</label>
+          <select id="ptkp">
+            <option value="TK0" selected>TK/0 — tidak kawin, 0 tanggungan (Rp54 juta)</option>
+            <option value="TK1">TK/1 — tidak kawin, 1 tanggungan</option>
+            <option value="K0">K/0 — kawin, 0 tanggungan</option>
+            <option value="TK2">TK/2 — tidak kawin, 2 tanggungan</option>
+            <option value="K1">K/1 — kawin, 1 tanggungan</option>
+            <option value="TK3">TK/3 — tidak kawin, 3 tanggungan</option>
+            <option value="K2">K/2 — kawin, 2 tanggungan</option>
+            <option value="K3">K/3 — kawin, 3 tanggungan (Rp72 juta)</option>
+          </select>
+        </div>
+        <details class="adv" open>
+          <summary>BPJS dan risiko JKK</summary>
+          <div class="field mt8">
+            <label for="jkk">Tingkat risiko JKK (dibayar perusahaan)</label>
+            <select id="jkk">
+              <option value="0.0024" selected>Sangat rendah — 0,24%</option>
+              <option value="0.0054">Rendah — 0,54%</option>
+              <option value="0.0089">Sedang — 0,89%</option>
+              <option value="0.0127">Tinggi — 1,27%</option>
+              <option value="0.0174">Sangat tinggi — 1,74%</option>
+            </select>
+            <span class="hint">Premi JKK dan JKM yang dibayar perusahaan menambah penghasilan bruto PPh 21.</span>
+          </div>
+          <label style="display:flex;gap:8px;align-items:center;font-size:13px;font-weight:700"><input type="checkbox" id="kes" checked> Ikut BPJS Kesehatan (1% karyawan, 4% perusahaan)</label>
+          <label style="display:flex;gap:8px;align-items:center;font-size:13px;font-weight:700;margin-top:6px"><input type="checkbox" id="jp" checked> Ikut Jaminan Pensiun (1% karyawan, 2% perusahaan)</label>
+        </details>
+
+      </form>
+      <div class="card result-card" id="resultCard">
+        
+        <div class="result-head"><h3>Hasil</h3><span class="badge" id="rCat">Kategori</span></div>
+        <div class="bigRow"><div><div class="lbl">Gaji bersih (Jan–Nov)</div><div class="num" id="rNet">Rp0</div></div><div class="delta" id="rRate">0%</div></div>
+        <div class="rrow"><span class="k">Gaji pokok + tunjangan tetap</span><span class="v" id="rUpah">Rp0</span></div>
+        <div class="rrow"><span class="k">Batas upah BPJS Kesehatan</span><span class="v" id="rKesBase">Rp0</span></div>
+        <div class="rrow"><span class="k">BPJS Kesehatan karyawan 1%</span><span class="v neg" id="rKesEe">Rp0</span></div>
+        <div class="rrow"><span class="k">JHT karyawan 2%</span><span class="v neg" id="rJhtEe">Rp0</span></div>
+        <div class="rrow"><span class="k">JP karyawan 1% (batas upah <span id="rJpBase">Rp0</span>)</span><span class="v neg" id="rJpEe">Rp0</span></div>
+        <div class="rrow"><span class="k">Total iuran BPJS karyawan</span><span class="v" id="rPotEe">Rp0</span></div>
+        <div class="rrow"><span class="k">Premi BPJS dibayar perusahaan (penambah bruto)</span><span class="v" id="rTunjPajak">Rp0</span></div>
+        <div class="rrow"><span class="k">Penghasilan bruto PPh 21</span><span class="v" id="rBruto">Rp0</span></div>
+        <div class="rrow"><span class="k">Kategori &amp; tarif TER</span><span class="v" id="rBracket">0%</span></div>
+        <div class="rrow"><span class="k">PPh 21 bulan ini</span><span class="v neg" id="rPph">Rp0</span></div>
+        <div class="rrow total"><span class="k">Gaji bersih diterima</span><span class="v" id="rNet2">Rp0</span></div>
+        <div class="rrow"><span class="k">Gaji bersih bulan Desember</span><span class="v" id="rNetDes">Rp0</span></div>
+        <p class="note" id="rDesNote">Desember dihitung ulang setahun dengan tarif Pasal 17.</p>
+        <details class="adv">
+          <summary>Hitungan setahun &amp; biaya perusahaan</summary>
+          <div class="rrow"><span class="k">Bruto setahun</span><span class="v" id="rBrutoSetahun">Rp0</span></div>
+          <div class="rrow"><span class="k">Biaya jabatan 5% (maks Rp6 juta)</span><span class="v" id="rBiaya">Rp0</span></div>
+          <div class="rrow"><span class="k">Iuran JHT + JP karyawan setahun</span><span class="v" id="rIuran">Rp0</span></div>
+          <div class="rrow"><span class="k">Penghasilan neto</span><span class="v" id="rNeto">Rp0</span></div>
+          <div class="rrow"><span class="k">PTKP</span><span class="v" id="rPtkp">Rp0</span></div>
+          <div class="rrow"><span class="k">PKP (dibulatkan ke bawah ribuan)</span><span class="v" id="rPkp">Rp0</span></div>
+          <div class="rrow"><span class="k">PPh 21 setahun (Pasal 17)</span><span class="v" id="rTaxYear">Rp0</span></div>
+          <div class="rrow"><span class="k">PPh Desember</span><span class="v" id="rPphDes">Rp0</span></div>
+          <div class="rrow"><span class="k">Tarif efektif setahun</span><span class="v" id="rEff">0%</span></div>
+          <div class="rrow"><span class="k">JHT perusahaan 3,7%</span><span class="v" id="rErJht">Rp0</span></div>
+          <div class="rrow"><span class="k">JP perusahaan 2%</span><span class="v" id="rErJp">Rp0</span></div>
+          <div class="rrow"><span class="k">Kesehatan, JKK, JKM perusahaan</span><span class="v" id="rErLain">Rp0</span></div>
+          <div class="rrow total"><span class="k">Total biaya perusahaan per bulan</span><span class="v" id="rBiayaEr">Rp0</span></div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section">
+    <h2>Perbandingan antar status PTKP</h2>
+    <p class="sub">Bruto dan gaji pokok yang sama, tarif TER berbeda menurut kategori.</p>
+    <div class="table-scroll">
+      <table class="tbl">
+        <thead><tr><th>Status</th><th>Kategori</th><th>Tarif TER</th><th>PPh 21/bulan</th><th>Gaji bersih</th></tr></thead>
+        <tbody id="ptkpBody"></tbody>
+      </table>
+    </div>
+    <p class="table-note">TER hanya menentukan potongan Januari–November. Pada Desember pajak setahun dihitung ulang dengan tarif Pasal 17 dan PTKP Anda.</p>
+  </section>
+
+  <section class="section">
+    <h2>Empat hal yang membuat slip gaji tidak cocok</h2>
+    <div class="kpi-grid">
+      <div class="kpi"><small>Bruto bukan gaji</small><b>+premi</b><span>Premi BPJS Kesehatan 4%, JKK dan JKM yang dibayar perusahaan ikut dihitung sebagai penghasilan Anda.</span></div>
+      <div class="kpi"><small>Dasar BPJS dibatasi</small><b>Rp12 juta</b><span>Kesehatan memakai batas upah Rp12 juta; Jaminan Pensiun Rp11.086.300 sejak Maret 2026; JHT tanpa batas.</span></div>
+      <div class="kpi"><small>Dasar BPJS beda dengan pajak</small><b>Tunjangan tetap</b><span>Uang makan harian, lembur, dan insentif tidak masuk dasar BPJS tetapi tetap kena pajak.</span></div>
+      <div class="kpi"><small>Desember beda</small><b>Pasal 17</b><span>Januari–November memakai TER; Desember menghitung pajak setahun lalu mengurangi yang sudah dipotong.</span></div>
+    </div>
+    <div class="callout warn"><b>Insentif PPh 21 DTP 2026.</b> Untuk pegawai di sektor padat karya tertentu (alas kaki, tekstil dan pakaian jadi, furnitur, kulit, pariwisata) dengan penghasilan bruto tetap dan teratur paling banyak Rp10 juta sebulan, PPh 21 ditanggung pemerintah sepanjang 2026 (PMK 105/2025). Jika perusahaan Anda memenuhi syarat, potongan PPh 21 di slip bisa nol meski kalkulator ini menampilkan angka.</div>
+  </section>
+
+  <section class="section">
+    <h2>Cara menghitung gaji bersih</h2>
+    <div class="two-col">
+      <div class="card"><h3>Urutan yang benar</h3>
+        <ol class="prose" style="margin:0;padding-left:20px">
+          <li>Tentukan upah: gaji pokok + tunjangan tetap.</li>
+          <li>Hitung iuran karyawan: Kesehatan 1%, JHT 2%, JP 1% dari upah dengan batas masing-masing.</li>
+          <li>Hitung bruto PPh 21: upah + premi perusahaan (Kesehatan, JKK, JKM) + penghasilan tidak teratur.</li>
+          <li>Cari tarif TER sesuai kategori PTKP, kalikan bruto, bulatkan ke bawah.</li>
+          <li>Gaji bersih = upah + tidak teratur − iuran karyawan − PPh 21.</li>
+        </ol>
+      </div>
+      <div class="card"><h3>Yang tidak dipotong dari gaji</h3>
+        <ul class="prose" style="margin:0;padding-left:20px">
+          <li>PPh 22 atau PPh final UMKM atas omzet pribadi Anda.</li>
+          <li>Iuran JKK, JKM, dan bagian perusahaan — itu biaya perusahaan, bukan potongan Anda.</li>
+          <li>Zakat melalui perusahaan bisa mengurangi PPh 21, tetapi tidak dihitung di sini.</li>
+          <li>Angsuran pinjaman, koperasi, atau denda kehadiran — urusan internal perusahaan.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section faq" id="faq">
+    <h2>Pertanyaan yang sering diajukan</h2>
+    <details><summary>Bagaimana cara menghitung gaji bersih dari gaji kotor?</summary><div class="ans"><p>Gaji bersih = gaji pokok + tunjangan tetap + penghasilan tidak teratur − iuran BPJS karyawan (Kesehatan 1%, JHT 2%, JP 1%) − PPh 21. Untuk gaji Rp10 juta dan status TK/0, iurannya Rp400.000 dan PPh 21 sekitar Rp261.350, sehingga gaji bersih sekitar Rp9,34 juta.</p></div></details>
+<details><summary>Berapa persen potongan BPJS dari gaji?</summary><div class="ans"><p>Bagian karyawan 4% dari upah bila ikut semua program: 1% BPJS Kesehatan, 2% JHT, dan 1% Jaminan Pensiun. Batas upah Kesehatan Rp12 juta dan JP Rp11.086.300; JHT tidak dibatasi.</p></div></details>
+<details><summary>Apakah tunjangan ikut dihitung sebagai dasar BPJS?</summary><div class="ans"><p>Hanya tunjangan tetap. Uang makan harian, uang transport per kehadiran, lembur, dan insentif tidak masuk dasar iuran BPJS, tetapi tetap menjadi penghasilan yang kena PPh 21.</p></div></details>
+<details><summary>Kenapa potongan PPh 21 saya berbeda di bulan Desember?</summary><div class="ans"><p>Januari sampai November memakai tarif efektif rata-rata (TER) pada bruto bulanan. Desember menghitung pajak setahun dengan tarif Pasal 17, mengurangi PPh yang sudah dipotong sebelas bulan, lalu memotong selisihnya — bisa lebih besar, lebih kecil, atau nol.</p></div></details>
+<details><summary>Apakah PTKP berubah pada 2026?</summary><div class="ans"><p>Belum. PTKP masih mengikuti PMK 101/PMK.010/2016: TK/0 Rp54 juta, tambahan Rp4,5 juta untuk kawin dan Rp4,5 juta per tanggungan, maksimal tiga tanggungan. Wacana kenaikan masih dibahas tanpa peraturan yang berlaku.</p></div></details>
+<details><summary>Apakah bonus dan THR kena PPh 21?</summary><div class="ans"><p>Ya, keduanya menambah bruto pada bulan dibayarkan, sehingga tarif TER bisa naik ke lapisan berikutnya. Karena itu potongan PPh 21 di bulan THR biasanya lebih besar dari bulan biasa.</p></div></details>
+  </section>
+
+  <section class="section">
+    <div class="sources">
+      <h3>Sources <span class="src-date">checked 2026-12-07</span></h3>
+      <ul>
+        <li>DJP — PMK 168/2023 dan PP 58/2023: tarif efektif rata-rata (TER) PPh 21 bulanan, kategori A/B/C, dan tarif Pasal 17 pada masa pajak terakhir — <a href="https://www.pajak.go.id/id/siaran-pers/perhitungan-pph-21-lebih-mudah-berikut-ketentuannya" rel="noopener nofollow" target="_blank">pajak.go.id</a>.</li>
+<li>DJP — tabel TER kategori A, B, dan C (lampiran PP 58/2023) — <a href="https://jdih.kemenkeu.go.id/dok/pp-58-tahun-2023" rel="noopener nofollow" target="_blank">jdih.kemenkeu.go.id</a>.</li>
+<li>PMK 101/PMK.010/2016 — PTKP Rp54 juta, tambahan kawin dan tanggungan — <a href="https://www.pajak.go.id/" rel="noopener nofollow" target="_blank">pajak.go.id</a>.</li>
+<li>BPJS Kesehatan — iuran 1% karyawan dan 4% perusahaan, batas upah Rp12 juta (Perpres 64/2020) — <a href="https://www.bpjs-kesehatan.go.id/" rel="noopener nofollow" target="_blank">bpjs-kesehatan.go.id</a>.</li>
+<li>BPJS Ketenagakerjaan — JHT 2%/3,7%, JP 1%/2%, batas upah JP Rp11.086.300 mulai Maret 2026 (PP 45/2015; surat B/1226/022026) — <a href="https://www.bpjsketenagakerjaan.go.id/" rel="noopener nofollow" target="_blank">bpjsketenagakerjaan.go.id</a>.</li>
+<li>PMK 105/2025 — insentif PPh 21 ditanggung pemerintah tahun 2026 untuk sektor padat karya tertentu — <a href="https://jdih.kemenkeu.go.id/dok/pmk-105-tahun-2025" rel="noopener nofollow" target="_blank">jdih.kemenkeu.go.id</a>.</li>
+      </ul>
+      <p style="margin:10px 0 0">Ini perkiraan untuk perencanaan, bukan nasihat pajak atau payroll. Konfirmasi ke instansi resmi atau bagian HRD sebelum dipakai.</p>
+    </div>
+    <h2 class="mt16" style="font-size:1.05rem">Kalkulator terkait</h2>
+    <div class="related">
+      <a href="kalkulator-pph-21.html"><strong>Kalkulator PPh 21 TER</strong><span>Hanya pajaknya, dengan tabel TER lengkap A/B/C.</span></a>
+<a href="kalkulator-thr-2026.html"><strong>Kalkulator THR 2026</strong><span>THR proporsional, pajak, dan batas tanggal bayar.</span></a>
+<a href="index.html"><strong>Kalkulator Shopee &amp; TikTok Shop</strong><span>Biaya admin, komisi, dan laba bersih penjual.</span></a>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="foot-brand"><span class="brand-mark">UL</span> UntungLab</div>
+        <p>Kalkulator pajak &amp; gaji 2026. Alat independen, bukan bagian dari DJP, BPJS, atau platform mana pun.</p>
+        <p><a href="privacy.html">Kebijakan privasi</a></p>
+      </div>
+      <div class="foot">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="kalkulator-gaji-bersih.html">Gaji bersih</a></li>
+          <li><a href="kalkulator-pph-21.html">PPh 21</a></li>
+          <li><a href="kalkulator-thr-2026.html">THR</a></li>
+          <li><a href="index.html">Shopee/TikTok</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>Kalkulator gratis lainnya</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">All free calculators</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 UntungLab. Rates checked 7 December 2026.</div>
+  </div>
+</footer>
+
+<script>
+
+  var LOC='id-ID';
+  var nf0=new Intl.NumberFormat(LOC,{maximumFractionDigits:0});
+  var nf2=new Intl.NumberFormat(LOC,{minimumFractionDigits:2,maximumFractionDigits:2});
+  var PRE="Rp";
+  function money0(v){ return PRE+nf0.format(Math.round(v)); }
+  function money2(v){ return PRE+nf2.format(v); }
+  function num(id){ var el=document.getElementById(id); if(!el) return 0; var v=parseFloat(String(el.value).replace(/,/g,'')); return isFinite(v)?v:0; }
+  function txt(id,v){ var el=document.getElementById(id); if(el) el.textContent=v; }
+  function pct(v){ return (v*100).toLocaleString(LOC,{maximumFractionDigits:2})+'%'; }
+  function on(ids,fn){ ids.forEach(function(id){ var el=document.getElementById(id); if(el){ el.addEventListener('input',fn); el.addEventListener('change',fn); } }); }
+  function qs(k){ try{ return new URLSearchParams(location.search).get(k); }catch(e){ return null; } }
+
+  var PTKP={'TK0':54000000,'TK1':58500000,'K0':58500000,'TK2':63000000,'K1':63000000,'TK3':67500000,'K2':67500000,'K3':72000000};
+  var PTKP_LABEL={'TK0':'TK/0','TK1':'TK/1','K0':'K/0','TK2':'TK/2','K1':'K/1','TK3':'TK/3','K2':'K/2','K3':'K/3'};
+  var CAT={'TK0':'A','TK1':'A','K0':'A','TK2':'B','K2':'B','TK3':'B','K1':'B','K3':'C'};
+  var TER={
+   A:[[5400000,0],[5650000,0.0025],[5950000,0.005],[6300000,0.0075],[6750000,0.01],[7500000,0.0125],[8550000,0.015],[9650000,0.0175],[10050000,0.02],[10350000,0.0225],[10700000,0.025],[11050000,0.03],[11600000,0.035],[12500000,0.04],[13750000,0.05],[15100000,0.06],[16950000,0.07],[19750000,0.08],[24150000,0.09],[26450000,0.10],[28000000,0.11],[30050000,0.12],[32400000,0.13],[35400000,0.14],[39100000,0.15],[43850000,0.16],[47800000,0.17],[51400000,0.18],[56300000,0.19],[62200000,0.20],[68600000,0.21],[77500000,0.22],[89000000,0.23],[103000000,0.24],[125000000,0.25],[157000000,0.26],[206000000,0.27],[337000000,0.28],[454000000,0.29],[550000000,0.30],[695000000,0.31],[910000000,0.32],[1400000000,0.33],[Infinity,0.34]],
+   B:[[6200000,0],[6500000,0.0025],[6850000,0.005],[7300000,0.0075],[9200000,0.01],[10750000,0.015],[11250000,0.02],[11600000,0.025],[12600000,0.03],[13600000,0.04],[14950000,0.05],[16400000,0.06],[18450000,0.07],[21850000,0.08],[26000000,0.09],[27700000,0.10],[29350000,0.11],[31450000,0.12],[33950000,0.13],[37100000,0.14],[41100000,0.15],[45800000,0.16],[49500000,0.17],[53800000,0.18],[58500000,0.19],[64000000,0.20],[71000000,0.21],[80000000,0.22],[93000000,0.23],[109000000,0.24],[129000000,0.25],[163000000,0.26],[211000000,0.27],[374000000,0.28],[459000000,0.29],[555000000,0.30],[704000000,0.31],[957000000,0.32],[1405000000,0.33],[Infinity,0.34]],
+   C:[[6600000,0],[6950000,0.0025],[7350000,0.005],[7800000,0.0075],[8850000,0.01],[9800000,0.0125],[10950000,0.015],[11200000,0.0175],[12050000,0.02],[12950000,0.03],[14150000,0.04],[15550000,0.05],[17050000,0.06],[19500000,0.07],[22700000,0.08],[26600000,0.09],[28100000,0.10],[30100000,0.11],[32600000,0.12],[35400000,0.13],[38900000,0.14],[43000000,0.15],[47400000,0.16],[51200000,0.17],[55800000,0.18],[60400000,0.19],[66700000,0.20],[74500000,0.21],[83200000,0.22],[95600000,0.23],[110000000,0.24],[134000000,0.25],[169000000,0.26],[221000000,0.27],[390000000,0.28],[463000000,0.29],[561000000,0.30],[709000000,0.31],[965000000,0.32],[1419000000,0.33],[Infinity,0.34]]
+  };
+  function terLookup(cat, bruto){
+    var t=TER[cat];
+    for(var i=0;i<t.length;i++){ if(bruto<=t[i][0]) return {rate:t[i][1], upper:t[i][0], lower: i===0?0:t[i-1][0]}; }
+    return {rate:0.34, upper:Infinity, lower:0};
+  }
+  function pasal17(pkp){
+    var bands=[[60000000,0.05],[190000000,0.15],[250000000,0.25],[4500000000,0.30],[Infinity,0.35]];
+    var t=0,left=pkp,i; for(i=0;i<bands.length;i++){ if(left<=0) break; var w=Math.min(left,bands[i][0]); t+=w*bands[i][1]; left-=w; } return t;
+  }
+  function marginal17(pkp){
+    if(pkp<=60000000) return 0.05; if(pkp<=250000000) return 0.15; if(pkp<=500000000) return 0.25; if(pkp<=5000000000) return 0.30; return 0.35;
+  }
+
+  function calc(){
+    var pokok=num('pokok'), tun=num('tun'), bonus=num('bonus');
+    var ptkp=document.getElementById('ptkp').value;
+    var jkk=parseFloat(document.getElementById('jkk').value);
+    var ikutKes=document.getElementById('kes').checked, ikutJp=document.getElementById('jp').checked;
+    var upah=pokok+tun;
+    var kesBase=Math.min(upah,12000000), jpBase=Math.min(upah,11086300);
+    var kesEe=ikutKes?0.01*kesBase:0, kesEr=ikutKes?0.04*kesBase:0;
+    var jhtEe=0.02*upah, jhtEr=0.037*upah;
+    var jpEe=ikutJp?0.01*jpBase:0, jpEr=ikutJp?0.02*jpBase:0;
+    var jkkEr=jkk*upah, jkmEr=0.003*upah;
+    var premi=kesEr+jkkEr+jkmEr;
+    var bruto=upah+bonus+premi;
+    var cat=CAT[ptkp];
+    var look=terLookup(cat,bruto);
+    var pph=Math.floor(bruto*look.rate);
+    var potEe=kesEe+jhtEe+jpEe;
+    var net=upah+bonus-potEe-pph;
+    // setahun
+    var brutoSetahun=(upah+bonus)*12+premi*12;
+    var biaya=Math.min(0.05*brutoSetahun,6000000);
+    var iuran=(jhtEe+jpEe)*12;
+    var neto=brutoSetahun-biaya-iuran;
+    var pkp=Math.max(0,Math.floor((neto-PTKP[ptkp])/1000)*1000);
+    var taxYear=Math.floor(pasal17(pkp));
+    var pphDes=taxYear-11*pph;
+    var netDes=upah+bonus-potEe-Math.max(0,pphDes);
+    var biayaEr=upah+bonus+premi+jhtEr+jpEr;
+
+    txt('aNet',money0(net));
+    txt('aText','Dari '+money0(upah+bonus)+', potongan Anda '+money0(potEe+pph)+' ('+pct(upah+bonus>0?(potEe+pph)/(upah+bonus):0)+'). PPh 21 memakai TER kategori '+cat+' sebesar '+(look.rate*100).toLocaleString('id-ID')+'%.');
+    txt('aPph',money0(pph));
+    txt('aCat','TER '+cat);
+    txt('rUpah',money2(upah));
+    txt('rKesBase',money0(kesBase));
+    txt('rKesEe',money0(kesEe));
+    txt('rJhtEe',money0(jhtEe));
+    txt('rJpBase',money0(jpBase));
+    txt('rJpEe',money0(jpEe));
+    txt('rPotEe',money0(potEe));
+    txt('rBruto',money0(bruto));
+    txt('rTunjPajak',money0(premi));
+    txt('rCat',cat+' ('+PTKP_LABEL[ptkp]+')');
+    txt('rRate',(look.rate*100).toLocaleString('id-ID')+'%');
+    txt('rBracket',look.upper===Infinity?('di atas '+money0(look.lower)):(money0(look.lower)+' – '+money0(look.upper)));
+    txt('rPph',money0(pph));
+    txt('rNet',money0(net));
+    txt('rNet2',money0(net));
+    txt('rNetDes',money0(netDes));
+    txt('rPphDes',money0(Math.max(0,pphDes)));
+    txt('rDesNote',pphDes<0?'Desember tidak dipotong; kelebihan '+money0(-pphDes)+' dikembalikan lewat SPT.':'PPh Desember '+money0(pphDes)+' (rekonsiliasi setahun).');
+    txt('rBrutoSetahun',money0(brutoSetahun));
+    txt('rBiaya',money0(biaya));
+    txt('rIuran',money0(iuran));
+    txt('rNeto',money0(neto));
+    txt('rPtkp',money0(PTKP[ptkp]));
+    txt('rPkp',money0(pkp));
+    txt('rTaxYear',money0(taxYear));
+    txt('rEff',pct(brutoSetahun>0?taxYear/brutoSetahun:0));
+    txt('rErJht',money0(jhtEr));
+    txt('rErJp',money0(jpEr));
+    txt('rErLain',money0(kesEr+jkkEr+jkmEr));
+    txt('rBiayaEr',money0(biayaEr));
+    txt('rBiayaErBulan',money0(biayaEr));
+    var bar=document.getElementById('answerBar'); bar.classList.toggle('neg',pph>0);
+    // tabel PTKP banding
+    var tb=document.getElementById('ptkpBody'); tb.innerHTML='';
+    ['TK0','K0','K1','K2','K3'].forEach(function(k){
+      var c=CAT[k]; var l=terLookup(c,bruto); var p=Math.floor(bruto*l.rate);
+      tb.innerHTML+='<tr'+(k===ptkp?' class="hl"':'')+'><td>'+PTKP_LABEL[k]+'</td><td>'+c+'</td><td>'+(l.rate*100).toLocaleString('id-ID')+'%</td><td>'+money0(p)+'</td><td>'+money0(upah+bonus-potEe-p)+'</td></tr>';
+    });
+  }
+  on(['pokok','tun','bonus'],calc);
+  ['ptkp','jkk','kes','jp'].forEach(function(id){document.getElementById(id).addEventListener('change',calc);});
+  (function(){var q=qs('gaji'); if(q) document.getElementById('pokok').value=q; var p=qs('ptkp'); if(p) document.getElementById('ptkp').value=p;})();
+  calc();
+
+</script>
+<script async src="https://rulecalc.io/ga4.js"></script>
+<script src="https://rulecalc.io/report-share.js"
+  data-lang="id"
+  data-report-target="#resultCard"
+  data-cta-href="https://rulecalc.io/"
+  data-cta-label="Kalkulator gratis lainnya"
+  data-cta-note="Kalkulator pajak &amp; gaji untuk 12 negara"></script>
+<script src="https://rulecalc.io/url-state.js" defer></script>
+</body>
+</html>
